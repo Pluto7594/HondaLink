@@ -1,0 +1,30 @@
+# 构建产物（out/ 下仅随仓库发布当前版本的成品 APK，其余忽略）
+build/
+out/*
+!out/HondaLink-Head-1.5.apk
+!out/HondaLink-Phone-1.5.apk
+*.idsig
+*.dex
+*.class
+*.log
+
+# 本机配置与签名（不要提交）
+local.properties
+keystore/
+*.jks
+*.keystore
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# IDE / OS
+.idea/
+.gradle/
+*.iml
+.DS_Store
+Thumbs.db
+
+# 工具与编辑器
+.workbuddy/

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">HondaLink 车机端</string>
+    <color name="head_bg">#0B0D10</color>
+    <color name="head_accent">#4FC3F7</color>
+    <color name="head_text">#F2F5F8</color>
+    <color name="head_dim">#9AA5B1</color>
+    <color name="head_green">#8BC34A</color>
+
+    <style name="HeadTheme" parent="@android:style/Theme.Holo.NoActionBar">
+        <item name="android:windowBackground">@color/head_bg</item>
+        <item name="android:colorBackground">@color/head_bg</item>
+    </style>
+</resources>
